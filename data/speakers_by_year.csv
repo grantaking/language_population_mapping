@@ -215,9 +215,9 @@ Konkani,2050,2.61,2.83,scaled,Projected by scaling the current figure with UN WP
 Sinhala,1980,10.9,12.2,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Sinhala,2000,14.1,15.8,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Sinhala,2050,18,20.1,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
-Hindustani,1980,179,363,census,"Estimated from census language shares (India 1991, Pakistan 1981) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
-Hindustani,2000,285,580,census,"Estimated from census language shares (India 2001, Pakistan 1998) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
-Hindustani,2050,475,988,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+Hindustani,1980,179,350,census,"Estimated from census language shares (India 1991, Pakistan 1981) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
+Hindustani,2000,285,570,census,"Estimated from census language shares (India 2001, Pakistan 1998) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
+Hindustani,2050,475,1017,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Romani,1980,3.79,3.79,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Romani,2000,4.01,4.01,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Romani,2050,2.93,2.93,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken
