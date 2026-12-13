@@ -291,7 +291,7 @@ return Promise.all([d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countrie
   const selected=new Set(); let hoverLang=null;
   // every Arabic variety is paired with Modern Standard Arabic: hovering or selecting one also brings in MSA
   const MSA='Modern Standard Arabic';
-  function withMSA(langs){ const out=new Set(langs); if(FULL[MSA] && [...out].some(l=>ARABIC.has(l))) out.add(MSA); return out; }
+  function withMSA(langs){ const out=new Set(langs); if(FULL[MSA] && [...out].some(l=>MSA_LANGS.has(l))) out.add(MSA); return out; }
   const STORE_KEY='langDensityGlobe.presets.v1';
   function readStore(){ try{ const s=localStorage.getItem(STORE_KEY); if(s){ const a=JSON.parse(s); if(Array.isArray(a)) return a.filter(p=>p&&typeof p.name==='string'&&Array.isArray(p.langs)); } }catch(e){} return []; }
   function writeStore(){ try{ localStorage.setItem(STORE_KEY, JSON.stringify(presets)); }catch(e){} }
@@ -397,7 +397,7 @@ return Promise.all([d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countrie
     }
     const note = lang==='Modern Standard Arabic'
       ? '<div style="opacity:.8;margin-top:3px;font-style:italic">Formal and written register with no native speakers, shared across the Arabic-speaking world.</div>'
-      : ARABIC.has(lang) ? '<div style="opacity:.8;margin-top:3px;font-style:italic">Highlighted with Modern Standard Arabic, which is selected along with it.</div>'
+      : MSA_LANGS.has(lang) ? '<div style="opacity:.8;margin-top:3px;font-style:italic">Highlighted with Modern Standard Arabic, which is selected along with it.</div>'
       : (L2[lang] ? '<div style="opacity:.8;margin-top:3px;font-style:italic">Dim tint = where it\'s also a widespread second language.</div>' : '');
     tip.innerHTML='<div style="font-weight:700;font-size:13px;margin-bottom:1px">'+lang+'</div><div style="opacity:.75;margin-bottom:3px">'+(LANG2FAM[lang]||'')+' family</div><div>Native speakers: '+fmt(inf[0])+' ('+pct(popShare(inf[0]))+' of world population)</div><div>Total speakers: '+fmt(inf[1])+' ('+pct(popShare(inf[1]))+')</div>'+(hasGDP?(()=>{ const g=gdpFor(new Set([lang])); return '<div style="margin-top:3px">Plurality-region GDP: '+fmtUSD(g.pl)+' ('+pct(g.plS)+' of world)</div>'+'<div>Lingua franca GDP: '+fmtUSD(g.lf)+' ('+pct(g.lfS)+')</div>'; })():'')+(()=>{ const a=areaFor(new Set([lang])); return '<div style="margin-top:3px">Plurality-region area: '+fmtKm(a.pl)+' ('+pct(a.plS)+' of world land)</div><div>Lingua franca area: '+fmtKm(a.lf)+' ('+pct(a.lfS)+')</div>'; })()+yearLine+note+(selected.has(lang)?'<div style="opacity:.7;margin-top:3px">✓ selected — click to remove</div>':'<div style="opacity:.7;margin-top:3px">click to select</div>');
     tip.style.display='block'; const tw=tip.offsetWidth,th=tip.offsetHeight; let px=x+15,py=y+15;
