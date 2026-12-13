@@ -115,7 +115,7 @@ English glows in the 29 countries rated "very high" or "high" proficiency (a sco
 
 Hindustani (Hindi and Urdu) glows across all of India, as well as Pakistan and Nepal. Hindi is the most widely understood language in India and the usual bridge between language communities in much of the country, though less so in the south and northeast.
 
-French glows across francophone Africa, the Maghreb, Lebanon, Haiti, Madagascar and Belgium, plus Luxembourg, Djibouti and Burundi, where it is the language of government and the common working language. Mauritania, Rwanda and Vanuatu are left out because French has lost ground there (to Arabic, English and Bislama).
+French glows where at least half the population is francophone, according to the OIF report La Langue française dans le monde (2026 edition, estimates for 2025): Luxembourg (90%), Belgium (77%), Switzerland (67%), Gabon (68%), Congo (74%), Tunisia (63%), DR Congo (60%), Côte d'Ivoire (52%), Benin (52%) and Djibouti (50%). Where the report gives a figure from its broader "method 2", which also counts children aged 6 to 9 who are learning to read in French, that figure is used; otherwise the country table (pages 30 to 33) is used. No other country is marked, even where French is an official language (for example Senegal, Cameroon or Haiti).
 
 Swahili glows across Kenya, Uganda, Rwanda and Burundi, where it is an official language and the common trade language of the East African Community. It is already the main language in Tanzania.
 
