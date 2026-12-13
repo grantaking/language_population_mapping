@@ -248,8 +248,12 @@ return Promise.all([d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countrie
   const yk=y=>y==='current'?CUR_POP_YEAR:y;
   const hasGDP=Object.keys(GDPYR).length>0;
   function regionGDP(r){ const g=GDPYR[r.iso]; const v=g&&g[yk(YEAR)]; return v!=null?v*r.share:0; }
+  // Modern Standard Arabic covers Arabic-variety regions only in countries where it is marked (any row in second_language.csv)
+  const MSA_ISO=new Set([...(L2['Modern Standard Arabic']||[])].map(k=>k.split('|')[0]));
+  function msaCovers(iso,lang){ return ARABIC.has(lang) && MSA_ISO.has(iso); }
+  const MSA_LANGS=new Set(); Object.entries(KEYS).forEach(([k,r])=>{ if(msaCovers(k.split('|')[0],r.lang)) MSA_LANGS.add(r.lang); });
   function lfCovers(l,r){ // l is a lingua franca (second-language glow) in region r
-    if(l==='Modern Standard Arabic' && ARABIC.has(r.lang)) return true;
+    if(l==='Modern Standard Arabic' && msaCovers(r.iso,r.lang)) return true;
     const s=L2[l]; return !!(s && (s.has(r.iso)||s.has(r.iso+'|'+r.name)));
   }
   // plurality GDP: regions where any of langs is the plurality language; lingua franca GDP: those regions plus every region
@@ -319,7 +323,7 @@ return Promise.all([d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countrie
     const msaActive=active.has('Modern Standard Arabic'); const actArr=[...active];
     function spreadColor(m){
       const lang=m.userData.lang, iso=m.userData.iso, key=iso+'|'+m.userData.name;
-      if(msaActive && ARABIC.has(lang)) return MSACOL;
+      if(msaActive && msaCovers(iso,lang)) return MSACOL;
       for(let i=0;i<actArr.length;i++){ const s=L2[actArr[i]]; if(s && (s.has(iso)||s.has(key))) return SPREADCOL[actArr[i]]; }
       return null;
     }
@@ -330,7 +334,7 @@ return Promise.all([d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countrie
       if(c){ m.material.color.copy(b).lerp(c,0.35).multiplyScalar(0.65); m.material.emissive.copy(c).multiplyScalar(0.10); }
       else { m.material.color.copy(b).lerp(DIM,0.9); m.material.emissive.setHex(0x000000); }
     });
-    for(const k in legItems){ const it=legItems[k], on=active.has(k), halfOn=msaActive&&ARABIC.has(k);
+    for(const k in legItems){ const it=legItems[k], on=active.has(k), halfOn=msaActive&&MSA_LANGS.has(k);
       it.style.opacity=(!any||on)?'1':(halfOn?'0.62':'0.28'); it.style.fontWeight=selected.has(k)?'700':'400';
       it.firstChild.style.boxShadow=selected.has(k)?'0 0 0 2px rgba(255,255,255,.6)':'none'; }
   }

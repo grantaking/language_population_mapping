@@ -20,7 +20,7 @@ One row per language.
 | `color` | Hex color for the map and legend (see "How the colors were chosen" below). |
 | `native_millions`, `total_millions` | Global speaker counts shown in the tooltip and summed in the selection panel. |
 | `merge_into` | If filled, this language is drawn as the named language instead (for example `Hindi` with `merge_into = Hindustani`). The merged-into language needs its own row with its own color, counts, and legend position. The member row's color and counts are kept for reference but are not shown. Clear this cell to split a language back out (and give it a `legend_order`). |
-| `arabic_dialect` | TRUE for Arabic varieties. When Modern Standard Arabic is selected, these regions get the MSA tint. Each variety is also paired with Modern Standard Arabic: hovering over or selecting a variety highlights MSA too, and a selected variety's totals include MSA's speakers, GDP and area (each region still counted once). MSA can also be selected on its own. |
+| `arabic_dialect` | TRUE for Arabic varieties. When Modern Standard Arabic is selected, these regions get the MSA tint, but only in countries that have a Modern Standard Arabic row in `second_language.csv` (so Chadian Arabic regions are not covered by MSA). Each variety is also paired with Modern Standard Arabic: hovering over or selecting a variety highlights MSA too, and a selected variety's totals include MSA's speakers, GDP and area (each region still counted once). MSA can also be selected on its own. |
 
 A language appears in the legend only if some region uses it or it has rows in `second_language.csv`.
 
@@ -125,7 +125,7 @@ Spanish glows across all of Belize, where roughly half the population speaks it 
 
 Danish glows across Greenland, where it links Greenlanders and the Danish-speaking minority and is still widely used in government, education and business. Greenland has no GDP figure, so this adds land area but no GDP.
 
-Modern Standard Arabic glows across the Arab League members on the map, plus Western Sahara, so it also covers the Berber, Kurdish and other non-Arabic regions of those countries. Somalia, Djibouti and Somaliland are left out, because Arabic is not widely used there as a common language.
+Modern Standard Arabic follows the 40% rule using adult literacy as a stand-in, since nobody speaks it as a first language and it is learned at school. It glows in every Arab League member on the map (literacy from 50% in Iraq and 54% in Mauritania up to 98% in Jordan; UNESCO figures, 2015 to 2018), plus Western Sahara with Morocco, so it also covers the Berber regions of Morocco and Algeria, where schooling is in Arabic. In Iraq it does not glow in the three Kurdistan Region provinces (Dihok, Arbil and As-Sulaymaniyah), where schooling has been in Kurdish since the 1990s; Kirkuk (At-Ta'mim) and Syria's Hasaka are kept. Chad is not marked (literacy 22%), so its Chadian Arabic regions do not get the MSA tint. The Arabic-majority region of northern Israel (HaZafon) is marked, as Arab citizens are schooled in Arabic. Somalia, Djibouti and Somaliland are left out, because Arabic is not widely used there as a common language.
 
 ## population_by_year.csv
 

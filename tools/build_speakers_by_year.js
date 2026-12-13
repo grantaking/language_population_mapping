@@ -92,7 +92,9 @@ for (const L of legend) {
   const info = D.LANGINFO[L]; if (!info) continue;
   const [nat, tot] = info;
   const isMSA = L === 'Modern Standard Arabic';
-  const homeRegions = regions.filter(r => isMSA ? D.ARABIC.has(r.lang) : r.lang === L);
+  // MSA: Arabic-variety regions, only in countries where MSA is marked (as in the page)
+  const msaIso = new Set([...(D.L2['Modern Standard Arabic'] || [])].map(k => k.split('|')[0]));
+  const homeRegions = regions.filter(r => isMSA ? (D.ARABIC.has(r.lang) && msaIso.has(r.iso)) : r.lang === L);
   const A = anchors[L] || {};
   const anchoredIsos = Object.keys(A).filter(iso => A[iso].current);
   // current speakers by country (weights)
