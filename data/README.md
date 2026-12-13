@@ -111,9 +111,9 @@ One row per second-language glow zone.
 
 Regions where the language is already the plurality language show the full highlight instead of the glow, so a whole-country row is safe even when the language is native in part of that country.
 
-English glows across the UAE, Qatar, Kuwait and Bahrain, where foreign residents are about half to nine-tenths of the population and English is the common working language between communities (GLMM national statistics, 2024). Saudi Arabia and Oman are left out because Arabic dominates more of daily life there. English also glows where it is an official or working language that links communities: Hong Kong, Fiji, Eswatini, Lesotho, Rwanda, Bhutan and Cyprus. It glows across the whole European Union too, as the working language that links its members (it is already the main language in Ireland). So are the Western Balkan states outside the EU (Albania, Bosnia and Herzegovina, Kosovo, Montenegro, North Macedonia and Serbia). Switzerland is marked as well, where English often serves as a neutral language between the German, French and Italian-speaking regions, especially at work. Within the EU this is a broad simplification: in some members English is the everyday shared language with outsiders, while in others it is mostly a well-known foreign language.
+English glows in the 29 countries rated "very high" or "high" proficiency (a score of 550 or more) in the EF English Proficiency Index 2026: Sweden, Austria, Denmark, Germany, the Netherlands, Croatia, Portugal, Norway, Belgium, Greece, Slovakia, Romania, Latvia, South Africa, Poland, Zimbabwe, Finland, Hungary, Bulgaria, Kenya, Nigeria, Serbia, Malaysia, Czechia, the Philippines, Argentina, Switzerland, Honduras and Lithuania. No other country is marked, even where English is an official language (for example India or Ghana). The index does not rank countries where English is the main language, so the two Canadian regions where it is a second language (Quebec and Nunavut) are kept. The index is based on volunteer test-takers, so it tends to overstate proficiency.
 
-Hindustani (Hindi and Urdu) glows across all of India, as well as Pakistan and Nepal. Hindi is the most widely understood language in India and the usual bridge between language communities in much of the country, though less so in the south and northeast, where English often plays that role instead.
+Hindustani (Hindi and Urdu) glows across all of India, as well as Pakistan and Nepal. Hindi is the most widely understood language in India and the usual bridge between language communities in much of the country, though less so in the south and northeast.
 
 French glows across francophone Africa, the Maghreb, Lebanon, Haiti, Madagascar and Belgium, plus Luxembourg, Djibouti and Burundi, where it is the language of government and the common working language. Mauritania, Rwanda and Vanuatu are left out because French has lost ground there (to Arabic, English and Bislama).
 
@@ -121,7 +121,7 @@ Swahili glows across Kenya, Uganda, Rwanda and Burundi, where it is an official 
 
 Spanish glows across all of Belize, where roughly half the population speaks it alongside English and Kriol.
 
-Danish glows across Greenland, where it links Greenlanders and the Danish-speaking minority and is still widely used in government, education and business. English glows there too, as a growing second language, especially among younger people. Greenland has no GDP figure, so this adds land area but no GDP.
+Danish glows across Greenland, where it links Greenlanders and the Danish-speaking minority and is still widely used in government, education and business. Greenland has no GDP figure, so this adds land area but no GDP.
 
 Modern Standard Arabic glows across the Arab League members on the map, plus Western Sahara, so it also covers the Berber, Kurdish and other non-Arabic regions of those countries. Somalia, Djibouti and Somaliland are left out, because Arabic is not widely used there as a common language.
 
