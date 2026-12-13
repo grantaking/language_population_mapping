@@ -98,9 +98,9 @@ Serbo-Croatian,2050,14.1,17.4,scaled,Projected by scaling the current figure wit
 Bulgarian/Macedonian,1980,12.3,14.2,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Bulgarian/Macedonian,2000,11.3,13.1,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Bulgarian/Macedonian,2050,7.73,8.96,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
-English,1980,253,706,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
-English,2000,304,1019,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
-English,2050,416,1755,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+English,1980,253,771,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+English,2000,304,1058,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+English,2050,416,1713,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 German,1980,86.8,123,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 German,2000,91.1,129,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 German,2050,89.6,127,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
@@ -215,9 +215,9 @@ Konkani,2050,2.61,2.83,scaled,Projected by scaling the current figure with UN WP
 Sinhala,1980,10.9,12.2,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Sinhala,2000,14.1,15.8,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Sinhala,2050,18,20.1,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
-Hindustani,1980,179,352,census,"Estimated from census language shares (India 1991, Pakistan 1981) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
-Hindustani,2000,285,571,census,"Estimated from census language shares (India 2001, Pakistan 1998) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
-Hindustani,2050,475,1013,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+Hindustani,1980,179,363,census,"Estimated from census language shares (India 1991, Pakistan 1981) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
+Hindustani,2000,285,580,census,"Estimated from census language shares (India 2001, Pakistan 1998) and UN WPP 2024 population; other countries scaled by UN population change; second-language speakers scaled by population change in second-language zones"
+Hindustani,2050,475,988,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Romani,1980,3.79,3.79,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Romani,2000,4.01,4.01,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Romani,2050,2.93,2.93,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken
@@ -695,9 +695,9 @@ Kikuyu,2050,11.5,11.5,scaled,Projected by scaling the current figure with UN WPP
 Kamba,1980,1.29,1.29,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Kamba,2000,2.47,2.47,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Kamba,2050,6.67,6.67,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken
-Swahili,1980,4.03,27.2,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
-Swahili,2000,7.39,51.5,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
-Swahili,2050,28.5,148,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+Swahili,1980,4.03,27.4,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+Swahili,2000,7.39,48.5,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
+Swahili,2050,28.5,157,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken; second-language speakers scaled by population change in second-language zones
 Makhuwa,1980,2.77,2.77,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Makhuwa,2000,4.44,4.44,scaled,Estimated by scaling the current figure with UN WPP 2024 population change where the language is spoken
 Makhuwa,2050,15.5,15.5,scaled,Projected by scaling the current figure with UN WPP 2024 population change where the language is spoken

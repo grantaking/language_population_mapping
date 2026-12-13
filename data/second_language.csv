@@ -45,7 +45,25 @@ English,rwa,
 English,btn,
 English,cyp,
 English,lux,
-English,bel,Brussels
+English,aut,
+English,bel,
+English,bgr,
+English,hrv,
+English,cze,
+English,est,
+English,fra,
+English,deu,
+English,grc,
+English,hun,
+English,ita,
+English,lva,
+English,ltu,
+English,pol,
+English,prt,
+English,rou,
+English,svk,
+English,svn,
+English,esp,
 French,dza,
 French,mar,
 French,tun,
@@ -101,14 +119,7 @@ Mandarin,chn,
 Mandarin,twn,
 Hindustani,npl,
 Hindustani,pak,
-Hindustani,ind,Punjab
-Hindustani,ind,Gujarat
-Hindustani,ind,Maharashtra
-Hindustani,ind,Jammu and Kashmir
-Hindustani,ind,Goa
-Hindustani,ind,Arunachal Pradesh
-Hindustani,ind,Sikkim
-Hindustani,ind,Assam
+Hindustani,ind,
 Malay,idn,
 Malay,mys,
 Malay,brn,
@@ -161,6 +172,9 @@ Spanish,gtm,Alta Verapaz
 Spanish,blz,
 Thai,tha,
 Swahili,ken,
+Swahili,uga,
+Swahili,rwa,
+Swahili,bdi,
 Hausa,nga,Borno
 Hausa,nga,Yobe
 Bambara,mli,
