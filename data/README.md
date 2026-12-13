@@ -87,6 +87,7 @@ The main results of the check:
 
 - **Home language beats identity.** Barcelona, Tarragona, Bizkaia, Gipuzkoa, A Coruña and Pontevedra are Spanish-dominant at home, and Riga, Daugavpils and Rēzekne are Russian-dominant (2011 census). In the 2024 census, Bolivia's La Paz, Oruro, Chuquisaca and Cochabamba report Spanish as their main language.
 - **Regional languages that were missing.** About 100 languages were added to the legend: Isan (counted as Lao), Northern and Southern Thai, Kenyan, Ugandan, Ghanaian, Guinean and Sierra Leonean languages, Kabyle, Tachelhit, Kanuri, Zarma, K'iche', Q'eqchi', Gagauz, Abkhaz, Luri, Gilaki, Mazandarani and others.
+- **Cameroon's anglophone regions.** The North-West and South-West show English: Afrobarometer's 2022 survey found English is the household language of 16.6% of Cameroonians (French 49.4%), nearly all in those two regions.
 - **Census corrections.** Examples: Islamabad is Punjabi (2023 census), Limpopo is Sepedi (2022 census), Lakshadweep is Malayalam, Taiwan is Mandarin except six Hokkien-leaning counties (2020 census), and Singapore is English (2020 census).
 - **Ukraine.** Russian is shown only in the oblasts that Russia controls for the most part: Crimea, Sevastopol, Luhansk, Donetsk, Zaporizhzhia and Kherson (control from ukraine-war-analytics.com, February 2026). Every other oblast is Ukrainian. The Russian glow still covers the whole country as a second language.
 - **Kosovo** is drawn as its own territory (Albanian; 2024 census population).
@@ -121,7 +122,11 @@ Russian follows the same 40% rule: it glows where at least 40% of people speak i
 
 Portuguese follows the 40% rule: it glows in Mozambique (47% of people aged 5 and over speak it, 2017 census; provincial figures were not available, so the whole country is marked) and Cape Verde (no direct count, but schooling and media are in Portuguese and adult literacy is about 87%). Angola already has Portuguese as its main language. Guinea-Bissau (32%, 2009 census, where Kriol is the shared language) and Timor-Leste (where only 15 to 24 year olds pass 40%, at 50% in 2015, and Tetum is the shared language) are not marked.
 
-Swahili glows across Kenya, Uganda, Rwanda and Burundi, where it is an official language and the common trade language of the East African Community. It is already the main language in Tanzania.
+Swahili glows across Kenya and Uganda, where it is an official language and the common trade language of the East African Community. It is already the main language in Tanzania. Rwanda and Burundi are not marked: Swahili is official there but used mainly in cities and trade, likely well below 40%.
+
+Turkish is not marked as a lingua franca in Azerbaijan or northwestern Iran: Turkish and Azerbaijani are close enough to understand each other, but people there do not learn Turkish as a shared language. Malay is not marked in Singapore, where English is the shared language.
+
+Amharic glows in the Ethiopian regions where it is the working language of the regional government and schools but not already the main language: the Southern Nations, Nationalities and Peoples region, Gambela, Benishangul-Gumuz and Dire Dawa. Ethiopia's census has no recent second-language counts by region, so the regional working language is used as the stand-in, as literacy is for Arabic. Oromia, Tigray, Afar, Somali and Harari, which work in Oromo, Tigrinya, Afar and Somali, are not marked. Nationally, Amharic is the main language of 29% of Ethiopians (2007 census).
 
 Spanish glows across all of Belize, where roughly half the population speaks it alongside English and Kriol.
 
