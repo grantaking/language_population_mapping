@@ -1,171 +1,191 @@
-﻿language,iso3,region
-English,swe,
-English,aut,
-English,dnk,
-English,deu,
-English,nld,
-English,hrv,
-English,prt,
-English,nor,
-English,bel,
-English,grc,
-English,svk,
-English,rou,
-English,lva,
-English,zaf,
-English,pol,
-English,zwe,
-English,fin,
-English,hun,
-English,bgr,
-English,ken,
-English,nga,
-English,srb,
-English,mys,
-English,cze,
-English,phl,
-English,arg,
-English,che,
-English,hnd,
-English,ltu,
-English,hkg,
-English,can,Québec
-English,can,Nunavut
-French,lux,
-French,bel,
-French,che,
-French,gab,
-French,cog,
-French,tun,
-French,cod,
-French,civ,
-French,ben,
-French,dji,
-French,mar,
-French,cmr,
-French,sen,
-French,bfa,
-French,dza,
-French,hti,
-French,mli,
-French,tgo,
-French,deu,Saarland
-French,can,New Brunswick
-Russian,kaz,
-Russian,kgz,
-Russian,arm,
-Russian,geo,
-Russian,mda,
-Russian,est,
-Russian,lva,
-Russian,ltu,
-Russian,blr,
-Russian,ukr,
-Russian,rus,Tatarstan
-Russian,rus,Bashkortostan
-Russian,rus,Chuvash
-Russian,rus,Chechnya
-Russian,rus,Ingush
-Russian,rus,Dagestan
-Russian,rus,Kabardin-Balkar
-Russian,rus,Karachay-Cherkess
-Russian,rus,North Ossetia
-Russian,rus,Kalmyk
-Russian,rus,Sakha (Yakutia)
-Russian,rus,Tuva
-Mandarin,chn,
-Mandarin,twn,
-Hindustani,npl,
-Hindustani,pak,
-Hindustani,ind,Andaman and Nicobar
-Hindustani,ind,Daman and Diu
-Hindustani,ind,Arunachal Pradesh
-Hindustani,ind,Dadra and Nagar Haveli
-Hindustani,ind,Goa
-Hindustani,ind,Maharashtra
-Hindustani,ind,Punjab
-Hindustani,ind,Sikkim
-Hindustani,ind,Gujarat
-Hindustani,ind,Jammu and Kashmir
-Malay,idn,
-Malay,mys,
-Malay,brn,
-Portuguese,ago,
-Portuguese,moz,
-Portuguese,cpv,
-Spanish,gnq,
-Spanish,esp,Barcelona
-Spanish,esp,Bizkaia
-Spanish,esp,Gerona
-Spanish,esp,Gipuzkoa
-Spanish,esp,La Coruña
-Spanish,esp,Lugo
-Spanish,esp,Lérida
-Spanish,esp,Orense
-Spanish,esp,Pontevedra
-Spanish,esp,Tarragona
-Spanish,per,Apurímac
-Spanish,per,Ayacucho
-Spanish,per,Cusco
-Spanish,per,Huancavelica
-Spanish,bol,Chuquisaca
-Spanish,bol,Cochabamba
-Spanish,bol,La Paz
-Spanish,bol,Oruro
-Spanish,bol,Potosí
-Spanish,pry,
-Persian,irn,
-Persian,afg,
-Persian,tjk,
-Turkish,tur,
-Uzbek,uzb,
-Mongolian,mng,
-Thai,lao,
-Amharic,eth,"Southern Nations, Nationalities and Peoples"
-Amharic,eth,Gambela Peoples
-Amharic,eth,Benshangul-Gumaz
-Amharic,eth,Dire Dawa
-Burmese,mmr,
-Tagalog,phl,
-Spanish,gtm,Totonicapán
-Spanish,gtm,Quiché
-Spanish,gtm,Sololá
-Spanish,gtm,Alta Verapaz
-Spanish,blz,
-Thai,tha,
-Swahili,ken,
-Swahili,uga,
-Hausa,nga,Borno
-Hausa,nga,Yobe
-Bambara,mli,
-Wolof,sen,
-Vietnamese,vnm,
-Moroccan Arabic,mar,Souss - Massa - Draâ
-Chichewa,mwi,
-Algerian Arabic,dza,Tizi Ouzou
-Algerian Arabic,dza,Béjaïa
-Algerian Arabic,dza,Bouira
-Modern Standard Arabic,mar,
-Modern Standard Arabic,esh,
-Modern Standard Arabic,dza,
-Modern Standard Arabic,tun,
-Modern Standard Arabic,lby,
-Modern Standard Arabic,egy,
-Modern Standard Arabic,sdn,
-Modern Standard Arabic,mrt,
-Modern Standard Arabic,irq,At-Ta'mim
-Modern Standard Arabic,syr,
-Modern Standard Arabic,lbn,
-Modern Standard Arabic,jor,
-Modern Standard Arabic,pse,
-Modern Standard Arabic,sau,
-Modern Standard Arabic,yem,
-Modern Standard Arabic,omn,
-Modern Standard Arabic,are,
-Modern Standard Arabic,qat,
-Modern Standard Arabic,bhr,
-Modern Standard Arabic,kwt,
-Modern Standard Arabic,isr,HaZafon
-Mandarin,hkg,
-Mandarin,mac,
-Danish,grl,
+﻿language,iso3,region,year
+English,swe,,
+English,aut,,
+English,dnk,,
+English,deu,,
+English,nld,,
+English,hrv,,
+English,prt,,
+English,nor,,
+English,bel,,
+English,grc,,
+English,svk,,
+English,rou,,
+English,lva,,
+English,zaf,,
+English,pol,,
+English,zwe,,
+English,fin,,
+English,hun,,
+English,bgr,,
+English,ken,,
+English,nga,,
+English,srb,,
+English,mys,,
+English,cze,,
+English,phl,,
+English,arg,,
+English,che,,
+English,hnd,,
+English,ltu,,
+English,hkg,,
+English,est,,
+English,svn,,
+English,grl,,
+English,isl,,
+English,can,Québec,
+English,can,Nunavut,
+English,gha,,2050
+English,uga,,2050
+English,zmb,,2050
+English,mwi,,2050
+English,bwa,,2050
+English,nam,,2050
+English,sle,,2050
+English,lbr,,2050
+English,gmb,,2050
+English,swz,,2050
+English,lso,,2050
+English,rwa,,2050
+French,lux,,
+French,bel,,
+French,che,,
+French,gab,,
+French,cog,,
+French,tun,,
+French,cod,,
+French,civ,,
+French,ben,,
+French,dji,,
+French,mar,,
+French,cmr,,
+French,sen,,
+French,bfa,,-2050
+French,dza,,-2050
+French,hti,,
+French,mli,,-2050
+French,tgo,,
+French,deu,Saarland,
+French,can,New Brunswick,
+French,gin,,2050
+French,mdg,,2050
+Russian,kaz,,
+Russian,kgz,,
+Russian,arm,,
+Russian,geo,,-2050
+Russian,mda,,-2050
+Russian,est,,
+Russian,lva,,
+Russian,ltu,,-2050
+Russian,blr,,
+Russian,ukr,,-2050
+Russian,rus,Tatarstan,
+Russian,rus,Bashkortostan,
+Russian,rus,Chuvash,
+Russian,rus,Chechnya,
+Russian,rus,Ingush,
+Russian,rus,Dagestan,
+Russian,rus,Kabardin-Balkar,
+Russian,rus,Karachay-Cherkess,
+Russian,rus,North Ossetia,
+Russian,rus,Kalmyk,
+Russian,rus,Sakha (Yakutia),
+Russian,rus,Tuva,
+Mandarin,chn,,
+Mandarin,twn,,
+Hindustani,npl,,
+Hindustani,pak,,
+Hindustani,ind,Andaman and Nicobar,
+Hindustani,ind,Daman and Diu,
+Hindustani,ind,Arunachal Pradesh,
+Hindustani,ind,Dadra and Nagar Haveli,
+Hindustani,ind,Goa,
+Hindustani,ind,Maharashtra,
+Hindustani,ind,Punjab,
+Hindustani,ind,Sikkim,
+Hindustani,ind,Gujarat,
+Hindustani,ind,Jammu and Kashmir,
+Malay,idn,,
+Malay,mys,,
+Malay,brn,,
+Portuguese,ago,,
+Portuguese,moz,,
+Portuguese,cpv,,
+Portuguese,tls,,2050
+Portuguese,gnb,,2050
+Spanish,gnq,,
+Spanish,esp,Barcelona,
+Spanish,esp,Bizkaia,
+Spanish,esp,Gerona,
+Spanish,esp,Gipuzkoa,
+Spanish,esp,La Coruña,
+Spanish,esp,Lugo,
+Spanish,esp,Lérida,
+Spanish,esp,Orense,
+Spanish,esp,Pontevedra,
+Spanish,esp,Tarragona,
+Spanish,per,Apurímac,
+Spanish,per,Ayacucho,
+Spanish,per,Cusco,
+Spanish,per,Huancavelica,
+Spanish,bol,Chuquisaca,
+Spanish,bol,Cochabamba,
+Spanish,bol,La Paz,
+Spanish,bol,Oruro,
+Spanish,bol,Potosí,
+Spanish,pry,,
+Persian,irn,,
+Persian,afg,,
+Persian,tjk,,
+Turkish,tur,,
+Uzbek,uzb,,
+Mongolian,mng,,
+Thai,lao,,
+Amharic,eth,"Southern Nations, Nationalities and Peoples",
+Amharic,eth,Gambela Peoples,
+Amharic,eth,Benshangul-Gumaz,
+Amharic,eth,Dire Dawa,
+Burmese,mmr,,
+Tagalog,phl,,
+Spanish,gtm,Totonicapán,
+Spanish,gtm,Quiché,
+Spanish,gtm,Sololá,
+Spanish,gtm,Alta Verapaz,
+Spanish,blz,,
+Thai,tha,,
+Swahili,ken,,
+Swahili,uga,,
+Hausa,nga,Borno,
+Hausa,nga,Yobe,
+Bambara,mli,,
+Wolof,sen,,
+Vietnamese,vnm,,
+Moroccan Arabic,mar,Souss - Massa - Draâ,
+Chichewa,mwi,,
+Algerian Arabic,dza,Tizi Ouzou,
+Algerian Arabic,dza,Béjaïa,
+Algerian Arabic,dza,Bouira,
+Modern Standard Arabic,mar,,
+Modern Standard Arabic,esh,,
+Modern Standard Arabic,dza,,
+Modern Standard Arabic,tun,,
+Modern Standard Arabic,lby,,
+Modern Standard Arabic,egy,,
+Modern Standard Arabic,sdn,,
+Modern Standard Arabic,mrt,,
+Modern Standard Arabic,irq,At-Ta'mim,
+Modern Standard Arabic,syr,,
+Modern Standard Arabic,lbn,,
+Modern Standard Arabic,jor,,
+Modern Standard Arabic,pse,,
+Modern Standard Arabic,sau,,
+Modern Standard Arabic,yem,,
+Modern Standard Arabic,omn,,
+Modern Standard Arabic,are,,
+Modern Standard Arabic,qat,,
+Modern Standard Arabic,bhr,,
+Modern Standard Arabic,kwt,,
+Modern Standard Arabic,isr,HaZafon,
+Mandarin,hkg,,
+Mandarin,mac,,
+Danish,grl,,
